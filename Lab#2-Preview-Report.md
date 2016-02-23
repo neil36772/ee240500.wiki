@@ -1,5 +1,8 @@
 **Topics**
 
+* kermit、U-boot、TFTP、root的介紹
+* boot embedded Linux for Nitrogen6X的步驟
+
 **Introduction**
 
 * **kermit** : 代表通訊軟體系列以及網路連接，而且它能夠在大多數的電腦和執行系統上操作。kermit會先執行在主目錄裡初始化檔案(.kermit)的
