@@ -10,14 +10,14 @@
 
 **Related parts of our lab**
 
- (1)從Codesourcery安裝cross-compiler並測試是否運作
+1. 從Codesourcery安裝cross-compiler並測試是否運作
 
- (2)利用重新編譯kernel來增加或改變功能以及drivers。通常當增加新的硬體、改變網路連線或是用不同的文件系統的時候，我們需要重新配置
+2. 利用重新編譯kernel來增加或改變功能以及drivers。通常當增加新的硬體、改變網路連線或是用不同的文件系統的時候，我們需要重新配置
     kernel。(menuconfig是一個用來幫助kernel配置設定的console program)
 
- (3)修改root filesystem。Mount the ext3 image file並編譯/安裝OpenCV在extracted rootfs目錄裡，最後進行測試。
+3. 修改root filesystem。Mount the ext3 image file並編譯/安裝OpenCV在extracted rootfs目錄裡，最後進行測試。
 
- (4)測試新的kernel和rootfs
+4. 測試新的kernel和rootfs
 
 ***
 
@@ -33,5 +33,5 @@
   也產生native makefiles以及你偏好的編譯器環境裡之工作站。
 
 **Related parts of our lab**
-* 利用Cmake去設定自動cross-compile OpenCV
+1. 利用Cmake去設定自動cross-compile OpenCV
 
