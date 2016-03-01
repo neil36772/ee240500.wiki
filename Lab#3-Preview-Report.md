@@ -1,6 +1,7 @@
+ **Cross-compiler tool chains**
+
 **Topics**
 * Cross-compiler tool chains
-* CMake
 
 **Introduction**
 * Cross-compiler tool chains:
@@ -16,3 +17,18 @@
  (3)修改root filesystem。Mount the ext3 image file並編譯/安裝OpenCV在extracted rootfs目錄裡，最後進行測試。
 
  (4)測試新的kernel和rootfs
+
+***
+
+
+**CMake**
+
+**Topics**
+* CMake
+
+**Introduction**
+* CMake:
+  是一套用於cross-platform編譯與測試程式的open-source工具。他能夠利用簡單的平台與獨立於配置系統之外的編譯器來控制軟體的編譯。Cmake
+  也產生native makefiles以及你偏好的編譯器環境裡之工作站。
+
+**Related parts of our lab**
