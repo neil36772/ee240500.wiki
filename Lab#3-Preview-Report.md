@@ -10,4 +10,7 @@
 
  (1)從Codesourcery安裝cross-compiler並測試是否運作
 
- (2)利用重新編譯kernel來增加或改變功能以及drivers
+ (2)利用重新編譯kernel來增加或改變功能以及drivers。通常當增加新的硬體、改變網路連線或是用不同的文件系統的時候，我們需要重新配置
+    kernel。
+
+ (3)
