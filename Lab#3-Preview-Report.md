@@ -11,6 +11,6 @@
  (1)從Codesourcery安裝cross-compiler並測試是否運作
 
  (2)利用重新編譯kernel來增加或改變功能以及drivers。通常當增加新的硬體、改變網路連線或是用不同的文件系統的時候，我們需要重新配置
-    kernel。
+    kernel。(menuconfig是一個用來幫助kernel配置設定的console program)
 
- (3)
+ (3)修改root filesystem。Mount the ext3 image file並編譯/安裝OpenCV在extracted rootfs目錄裡，最後進行測試。
