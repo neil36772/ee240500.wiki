@@ -7,7 +7,8 @@
 * Cross-compiler tool chains:
   一種在ARM指令系統上用來編譯不同程式(如:kernel、應用裝置和libraries)的編譯器，不同於常見的native toolchain，在於cross-compiler 
   toolchain能夠在工作站上運作並產生code給目標。
-* 步驟:
+
+**Related parts of our lab**
 
  (1)從Codesourcery安裝cross-compiler並測試是否運作
 
@@ -32,3 +33,5 @@
   也產生native makefiles以及你偏好的編譯器環境裡之工作站。
 
 **Related parts of our lab**
+* 利用Cmake去設定自動cross-compile OpenCV
+
