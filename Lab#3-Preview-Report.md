@@ -33,5 +33,9 @@
   也產生native makefiles以及你偏好的編譯器環境裡之工作站。
 
 **Related parts of our lab**
+
 1. 利用Cmake去設定自動cross-compile OpenCV
 
+**Questions about the topic or our lab**
+
+無
