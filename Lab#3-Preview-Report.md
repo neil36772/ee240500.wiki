@@ -14,3 +14,5 @@
     kernel。(menuconfig是一個用來幫助kernel配置設定的console program)
 
  (3)修改root filesystem。Mount the ext3 image file並編譯/安裝OpenCV在extracted rootfs目錄裡，最後進行測試。
+
+ (4)測試新的kernel和rootfs
