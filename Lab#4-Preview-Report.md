@@ -10,6 +10,8 @@
 * RPC (Remote Procedure Call) : 
 遠端程序呼叫，由於預設NFS用來傳輸的埠口是隨機選擇小於 1024 以下的埠口來使用，所以需要RPC來指定對應的port number給用戶端，使其連上正確的埠口。
 
+* 當NFS伺服器進行檔案系統的分享時會有權限的問題產生。因此，NFS伺服器的啟動需要至少兩個RPC daemons來管理是否能夠登入以及用戶端能夠取得的權限。(rpc.nfsd : 管理用戶端是否能夠使用伺服器檔案系統掛載資訊；rpc.mountd : 管理是否取得使用NFS檔案系統的權限)
+
 **Related parts of our lab**
 
 
