@@ -14,7 +14,7 @@
 
 **Related parts of our lab**
 
-1. 目錄的建立
+1. 目錄的建立。
 
 2. 在host上安裝NFS server。這將讓輸出一個目錄/mnt/rfs並被Nitrogen6X mounted。
 
