@@ -1,6 +1,6 @@
 **Topics**
 
-* Network file systems (do not limited to NFS only
+* Network file systems (do not limited to NFS only)
 
 **Introduction**
 
