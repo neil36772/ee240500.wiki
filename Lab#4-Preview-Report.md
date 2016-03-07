@@ -13,6 +13,7 @@
 * 當NFS伺服器進行檔案系統的分享時會有權限的問題產生。因此，NFS伺服器的啟動需要至少兩個RPC daemons來管理是否能夠登入以及用戶端能夠取得的權限。(rpc.nfsd : 管理用戶端是否能夠使用伺服器檔案系統掛載資訊；rpc.mountd : 管理是否取得使用NFS檔案系統的權限)
 
 **Related parts of our lab**
+步驟
 
 
 
