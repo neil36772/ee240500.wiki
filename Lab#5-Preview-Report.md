@@ -55,9 +55,9 @@
 
 **Related parts of our lab**
 
-* 利用簡單的程式介面(建立於虛擬USB序列或RS-232)在Nitrogen6X蒐集感應的資料以及在Nitrogen6X與host Linux傳遞資訊。最後利用
+* 利用簡單的程式介面(建立於虛擬USB序列或RS-232)在Nitrogen6X蒐集感應的資料以及在Nitrogen6X與host Linux傳遞資訊。最後利用AJAX/HTML5
 
-  AJAX/HTML5將取得的資料表現出來。 
+  將取得的資料表現出來。 
 
 **Questions about the topic or our lab**
 
