@@ -29,9 +29,17 @@
 
 **Introduction**
 
-* Web framework : 建構於Web的應用程式上執行的框架，能夠支援動態網站、網路應用程式及網路服務的開發。
+* Web framework : 
+  
+  建構於Web的應用程式上執行的框架，能夠支援動態網站、網路應用程式及網路服務的開發。
 
 * HTML : 
+  
+  一種被瀏覽器用來描述內容以及網頁結構的語言。
+
+* Web server : 
+
+  一種負責傳送HTML給瀏覽器的應用程式。
 **Related parts of our lab**
 
 
