@@ -1,10 +1,22 @@
 **Topics**
 
 * Accelerometers
-* Web framework like ruby on rails, django, etc.
+
 
 **Introduction**
 
+
+**Related parts of our lab**
+
+
+
+
+
+**Topics**
+
+* Web framework like ruby on rails, django, etc.
+
+**Introduction**
 
 **Related parts of our lab**
 
