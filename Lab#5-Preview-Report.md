@@ -33,6 +33,14 @@
   
   建構於Web的應用程式上執行的框架，能夠支援動態網站、網路應用程式及網路服務的開發。
 
+* Ruby on Rails : 
+
+  一套非常有生產力、維護性高、容易佈署的Web開發框架。
+
+* Django : 
+
+  一個由Python寫來開發原始碼的Web framework使得開發複雜、資料庫驅動的網站變得簡單。
+
 * HTML : 
   
   一種被瀏覽器用來描述內容以及網頁結構的語言。
@@ -40,7 +48,15 @@
 * Web server : 
 
   一種負責傳送HTML給瀏覽器的應用程式。
+
+* HTTP : 
+
+  瀏覽器利用HTTP protocol(基於request-response model而建立的程式設計，是一種資料形式以及能通信兩端的步驟順序)下載web server。
+
 **Related parts of our lab**
 
+* 利用簡單的程式介面(建立於虛擬USB序列或RS-232)在Nitrogen6X蒐集感應的資料以及在Nitrogen6X與host Linux傳遞資訊。最後利用AJAX/HTML5
+
+  將取得的資料表現出來。 
 
 **Questions about the topic or our lab**
