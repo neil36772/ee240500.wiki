@@ -18,9 +18,9 @@
 
 **Related parts of our lab**
 
-* 以Nitrogen6X的板為基礎建立一個平台並以感應取得資料，而這個平台包括一個有3D加速度計的微控板(FRDM-KL25Z)、觸控感應、
+* 以Nitrogen6X的板為基礎建立一個平台並以感應取得資料，而這個平台包括一個有3D加速度計的微控板(FRDM-KL25Z)、觸控感應
 
-  httpd servers、一個能夠取得感應資料的程式，以及一個可以圖示資料的動態網頁。
+  、http servers、一個能夠取得感應資料的程式，以及一個可以表現資料的動態網頁。
 
 **Topics**
 
@@ -55,8 +55,10 @@
 
 **Related parts of our lab**
 
-* 利用簡單的程式介面(建立於虛擬USB序列或RS-232)在Nitrogen6X蒐集感應的資料以及在Nitrogen6X與host Linux傳遞資訊。最後利用AJAX/HTML5
+* 利用簡單的程式介面(建立於虛擬USB序列或RS-232)在Nitrogen6X蒐集感應的資料以及在Nitrogen6X與host Linux傳遞資訊。最後利用
 
-  將取得的資料表現出來。 
+  AJAX/HTML5將取得的資料表現出來。 
 
 **Questions about the topic or our lab**
+
+* AJAX/HTML5是什麼?
