@@ -14,6 +14,9 @@
   一種編譯工具，與make不同之處在於它能決定package和package間的相關性、能夠依照所需條件安排package以及決定每一個package的版本及其它 
   屬性。
 
+* The Yocto Project as a BSP provider(開發板支援套件) : 
+  利用Yocto能夠延伸出你想要的功能、寫出自己所需的machine配置、新增自己定義的圖案、以及透過Eclipse使用SDK(軟體開發工具包)。
+  
 
 
 **Related parts of our lab**
