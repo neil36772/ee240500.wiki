@@ -17,8 +17,18 @@
 * The Yocto Project as a BSP provider(開發板支援套件) : 
   利用Yocto能夠延伸出你想要的功能、寫出自己所需的machine配置、新增自己定義的圖案、以及透過Eclipse使用SDK(軟體開發工具包)。
   
-
-
 **Related parts of our lab**
+* 準備一個工作目錄並取得source code(原始碼)。
+
+* 安裝並建立build system以及一些必要的package，讓BitBake能夠使用。
+
+* 建立一個image。
+
+* 準備使用新的kernel和rootfs。
+
+* 新增packages到新的image。
+
+* 建立一個custom layer。
 
 **Questions about the topic or our lab**
+無。
