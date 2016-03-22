@@ -7,8 +7,14 @@
   追蹤能力，而且重要的是他不需要在相同的網路系統下工作。
 
 * Repo : 
-  一個Google建立於Git之上以用來管理Git資料庫、調整控制系統和自動化部分Android開發的作業。Repo指令是一種能夠適用於各種開發系統的Python  
-  script。
+  一個Google建立於Git之上以用來管理Git資料庫、調整控制系統和自動化部分Android開發的作業。Repo指令是一種能夠適用於各種開發系統的 
+  Python script。
+
+* BitBake : 
+  一種編譯工具，與make不同之處在於它能決定package和package間的相關性、能夠依照所需條件安排package以及決定每一個package的版本及其它 
+  屬性。
+
+
 
 **Related parts of our lab**
 
