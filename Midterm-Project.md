@@ -5,7 +5,7 @@
 
 **Project requirements**
 * Nitrogen6x : 
-  感測器 : 3D accelerometers、camera
+  感測器 : 3D accelerometers、camera、speaker
 
 * 在client端上能夠觀看板子上蒐集的各種資料，利用HTML5將蒐集到的資料展示出來
 
