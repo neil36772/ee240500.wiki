@@ -13,6 +13,7 @@
 * 先於Linux host上利用GDB除錯，接著會到板子上再操作一次，最後還會透過遠端server進行除錯。
 
 **Questions about the topic or our lab**
+
 無 
 
 **Topics**
