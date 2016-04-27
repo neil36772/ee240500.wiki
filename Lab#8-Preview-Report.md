@@ -1,5 +1,5 @@
 **Topics**
-
+* Introduction to Linux device driver programming and memory mapped IOs
 
 **Introduction**
 
@@ -8,4 +8,3 @@
 
 
 **Questions about the topic or our lab**
-
