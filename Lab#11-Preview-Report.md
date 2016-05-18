@@ -37,6 +37,8 @@
    4.暫存器指令集：Sr＝n 其中 r 代表是暫存器的編號，n代表是要指定給暫存器的數值
 
 **Related parts of our lab**
-
+* 我們將使用AT commands在boe-bot上進行基本配置。
 
 **Questions about the topic or our lab**
+
+無
