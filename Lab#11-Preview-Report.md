@@ -13,10 +13,11 @@
 工作群組為低速率無線個人區域網(WPAN:Wireless Personal Area Network)制定的標準。802.15.4標準定義了在個人區域網中通過射頻方式在裝置間進行互連的方式與協定，該標準使用避免衝突的載波監聽多址接入以方式作為媒體存取機制，同時支援星型與對等型拓撲結構。
 
 **Related parts of our lab**
-
+* 在實驗中，透過XBee(Zigbee protocol)使得板子與Propeller板子間傳遞訊息無須透過傳輸線。
 
 **Questions about the topic or our lab**
 
+無
 ***
 
 **Topics**
@@ -24,7 +25,12 @@
 
 
 **Introduction**
-
+* AT commands : 
+海斯命令集(Hayes command set；AT command set)，由許多短的字串組成長的命令，用於代表撥號、掛號以及改變通訊參數的動作，原本是為了海斯智慧300數據機所開發的一種命令語言。其命令可分為四種如下:
+1. 基本指令集：一個大寫字元跟著一個數值
+2. 延伸指令集：一個"&"以及一個大寫字元跟著一個數值，這是基本指令集的延伸
+3. 特殊指令集：通常用一個倒斜線（"\"）或一個百分比符號（"%"）
+4. 暫存器指令集：Sr＝n 其中 r 代表是暫存器的編號，n代表是要指定給暫存器的數值
 
 **Related parts of our lab**
 
