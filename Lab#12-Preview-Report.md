@@ -3,9 +3,8 @@
 
 **Introduction**
 * OpenCV (Open Source Computer Vision Library) : 
-
-一個跨平台的電腦視覺庫，可用於開發時的圖像處理、電腦視覺以及模式識別程式，並支援多個平台，包括Windows、Linux、iOS及Android平台等。
-OpenCV主要以C++語言編寫，且介面也是C++語言，而其中也有Python, Java等介面。這些語言的API介面函式可以通過線上文件獲得。
+  一個跨平台的電腦視覺庫，可用於開發時的圖像處理、電腦視覺以及模式識別程式，並支援多個平台，包括Windows、Linux、iOS及Android平台
+  等。OpenCV主要以C++語言編寫，且介面也是C++語言，而其中也有Python, Java等介面。這些語言的API介面函式可以通過線上文件獲得。
 
 * Image processing libraries : 
 影像圖片處理程式庫，利用程式語言來做一些基本的研究分析，例如顏色的組成，RGB的分佈，圖元的數量，影像的大小等簡單的需求，或者是想要自己讀入圖元來做一些運算，都能夠透過程式庫達到目的。例如OpenCV和其他比較常用的libraries，主要使用C++語言對圖像資料進行處理。
