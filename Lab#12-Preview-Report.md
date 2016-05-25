@@ -3,6 +3,7 @@
 
 **Introduction**
 * OpenCV (Open Source Computer Vision Library) : 
+
 一個跨平台的電腦視覺庫，可用於開發時的圖像處理、電腦視覺以及模式識別程式，並支援多個平台，包括Windows、Linux、iOS及Android平台等。
 OpenCV主要以C++語言編寫，且介面也是C++語言，而其中也有Python, Java等介面。這些語言的API介面函式可以通過線上文件獲得。
 
