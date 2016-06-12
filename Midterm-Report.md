@@ -15,4 +15,4 @@
    首先建立好一個rootfs並架設好NFS，最後按照步驟設定三軸加速計(MMA7660FC sensors)並以html5於網頁上以圖表的格式顯示接收到的資料，而當 
    數值超過一定的加速度時，網頁上會自動跳出寄信的選項
 
-__(code與示意圖上傳於"Code"裡，檔名為"Midterm Report")
+_(code與示意圖上傳於"Code"裡，檔名為"Midterm Report")_
