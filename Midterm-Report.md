@@ -10,7 +10,7 @@
    
    在client端上能夠觀看板子上蒐集的各種資料，利用HTML5將蒐集到的資料展示出來
 
-![](/images/modules/commit/trans_bg.gif)
+
 
 4. Setup : 
 
