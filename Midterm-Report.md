@@ -1,4 +1,4 @@
-**安全警示器**
+![](https://assets-cdn.github.com/images/modules/commit/trans_bg.gif)**安全警示器**
 
 1. 用途：
    
